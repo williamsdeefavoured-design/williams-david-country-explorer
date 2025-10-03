@@ -1,0 +1,210 @@
+/* Reset & global */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    background-color: #f4f6f8;
+    font-family: "Rubik", sans-serif;
+    color: #222;
+}
+
+/* Headings */
+h1 {
+    margin: 50px;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #223504;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin: 8px 0;
+}
+
+span {
+    color: #1db954; /* brighter green */
+    font-weight: bold;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 20px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    background-color: #fff8cc;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #1db954;
+    box-shadow: 0 0 8px rgba(29, 185, 84, 0.4);
+}
+
+/* Buttons */
+form button,
+.randomBtn,
+#toggleMode {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form button {
+    background-color: #1db954;
+    color: white;
+}
+
+form button:hover {
+    background-color: #17a74a;
+}
+
+.randomBtn {
+    margin-top: 30px;
+    background-color: #223504;
+    color: white;
+}
+
+.randomBtn:hover {
+    background-color: #162b17;
+}
+
+#toggleMode {
+    margin: 20px 0;
+    background-color: black;
+    color: white;
+}
+
+#toggleMode:hover {
+    background-color: #333;
+}
+
+/* Country box */
+.box {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 320px;
+    padding: 25px 20px;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Links */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #1db954;
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+/* Dark mode overrides */
+.dark-mode {
+    background-color: #032d30ff;
+    color: #f5f5f5;
+}
+
+.dark-mode .box {
+    background-color: #1a1a1a;
+    color: #eaeaea;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.dark-mode input {
+    background-color: #2a2a2a;
+    color: #f5f5f5;
+    border-color: #444;
+}
+
+.dark-mode a {
+    background-color: #00c896;
+}
+
+.dark-mode a:hover {
+    background-color: #00a67d;
+}
+
+.dark-mode #toggleMode {
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+
+a:hover {
+    background-color: #17a74a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    input {
+        max-width: 90%;
+    }
+
+    .box {
+        width: 90%;
+    }
+}
+
+
+/* I added this hover details with chatGPT */
+
+.box {
+  position: relative;
+  overflow: hidden;
+}
+
+.details {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #223504;
+  color: #fff;
+  padding: 15px;
+  font-family: "Rubik";
+  font-size: 14px;
+  line-height: 1.5;
+  transition: top 0.4s ease;
+}
+
+.box:hover .details {
+  top: 50%; /* slide into view */
+}
